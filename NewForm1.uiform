@@ -1,0 +1,50 @@
+﻿{
+  "Metadata": {
+    "Id": "7952ad9d-063a-4bc8-b0d8-df647ab3e5b3",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "NewForm1",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "First Name",
+        "placeholder": "FName",
+        "tableView": true,
+        "key": "firstName",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Last Name",
+        "placeholder": "Lname",
+        "hidden": true,
+        "tableView": true,
+        "key": "lastName",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Submit",
+        "action": "url",
+        "showValidations": false,
+        "tableView": false,
+        "key": "submit1",
+        "type": "button",
+        "input": true,
+        "url": "https://sora.chatgpt.com/onboarding",
+        "headers": [
+          {
+            "header": "",
+            "value": ""
+          }
+        ]
+      }
+    ]
+  }
+}
